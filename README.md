@@ -36,6 +36,20 @@ Reinforcement Learning · Humanoid & Robot Learning · Sequence Models
 
 ---
 
+### Technical Reports & Research Papers
+
+4. **Continuous-Control NEXUS: Evaluation of Hierarchical Skills, Symbolic Selection, Language-Generated Skills, and Visual Augmentation**  
+   **Ivan Smirnov**, Maryana Smirnova, Rosela Berberi, Anja Koroveshi  
+   *Technical Report*, Technical University of Darmstadt  
+   [[PDF]](https://tornadosky.github.io/doc/nexus_continuous_control.pdf) · [[Videos]](https://nexus-hrl.pages.dev/) · [[Code]](https://github.com/Tornadosky/nexus_project)
+
+5. **Collaborative Frontier Exploration and Confidence-Gated Map Alignment with Leo Rovers**  
+   **Ivan Smirnov**, Maryana Smirnova, Arda Cihan  
+   *Technical Report*, Resilient Cyber-Physical Systems Group, Technical University of Darmstadt  
+   [[PDF]](https://tornadosky.github.io/doc/leo_rover_distributed_robotics.pdf) · [[Video & Demo]](https://tornadosky.github.io/html/leo-rover-distributed.html) · [[Code]](https://github.com/Tornadosky/leo-rover)
+
+---
+
 ### Selected Research & Open-Source Projects
 
 | Project | Focus | Links |
@@ -43,8 +57,8 @@ Reinforcement Learning · Humanoid & Robot Learning · Sequence Models
 | **BenchNetRL** | Systematic benchmark of MLP, LSTM, GRU, Mamba/Mamba-2, Transformer-XL & GTrXL across RL tasks | [GitHub](https://github.com/SAIL-Research-Lab/BenchNetRL) · [arXiv](https://arxiv.org/abs/2505.15040) |
 | **Multi-Humanoid Motion Tracking** | Embodiment-aware URMA policy on MJX across 5 humanoids (H1, G1, T1, Atlas, Apollo) with raw & 96-bit FSQ motion windows | [GitHub](https://github.com/Tornadosky/robot_learning_ip) · [Videos](https://humanoid-tracking-videos.pages.dev/) |
 | **PEARL Franka Panda Manipulation** | RGB-D perception, MoveIt planning & behavior trees for autonomous cube-tower construction with failure recovery | [Webpage](https://tornadosky.github.io/html/pearl-cube-tower.html) · [Code](https://github.com/Tornadosky/cube_perception) · [Rosbag Viewer](https://4ebe4700.rosbag-debug-viewer.pages.dev/) |
-| **NEXUS Hierarchical RL** | Continuous-control hierarchical RL spanning low-level skills, symbolic selection, language, and vision | [GitHub](https://github.com/Tornadosky/nexus_project) · [Videos](https://nexus-hrl.pages.dev/) |
-| **Multi-Robot Collaborative SLAM** | ROS 2 Humble & Gazebo Harmonic multi-robot SLAM and autonomous exploration on Leo Rover | [GitHub](https://github.com/Tornadosky/leo-rover) |
+| **NEXUS Hierarchical RL** | Continuous-control hierarchical RL spanning low-level skills, symbolic selection, language-generated skills, and visual augmentation | [PDF](https://tornadosky.github.io/doc/nexus_continuous_control.pdf) · [Videos](https://nexus-hrl.pages.dev/) · [GitHub](https://github.com/Tornadosky/nexus_project) |
+| **Multi-Robot Collaborative SLAM** | ROS 2 Humble & Gazebo collaborative frontier exploration and confidence-gated map alignment with Leo Rovers | [Demo & Video](https://tornadosky.github.io/html/leo-rover-distributed.html) · [PDF](https://tornadosky.github.io/doc/leo_rover_distributed_robotics.pdf) · [GitHub](https://github.com/Tornadosky/leo-rover) |
 | **MOR-PPO** | Mixture-of-Recursions architecture exploration for Proximal Policy Optimization | [GitHub](https://github.com/Tornadosky/mor_ppo) |
 | **HPC-RAG** | Retrieval-augmented assistant and comparative evaluation across CPU/GPU HPC programming frameworks | [GitHub](https://github.com/Tornadosky/HPC-RAG) · [Zenodo](https://doi.org/10.5281/zenodo.15717299) |
 | **Label Errors in AD Datasets** | Automated detection and correction of annotation errors in autonomous driving perception datasets | [GitHub](https://github.com/Tornadosky/label-errors) · [Webpage](https://tornadosky.github.io/html/bplus.html) |
